@@ -148,11 +148,14 @@ flowchart LR
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `Python` `PyTorch` |
-| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `OpenCV` `YOLO` |
-| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `LangChain` `Streamlit` |
+| 🧬 [**ANN-Breast-Cancer-Classification**](https://github.com/marawanTamer/ANN-Breast-Cancer-Classification) | Breast cancer classification using Artificial Neural Networks (ANN) with TensorFlow and Keras. | `Python` `TensorFlow` `Keras` `Jupyter` |
+| 🖐️ [**mediapipe-live-vision**](https://github.com/marawanTamer/mediapipe-live-vision) | Real-time webcam app that combines object detection, hand gesture recognition, face emotion estimation, and body pose tracking using MediaPipe and OpenCV. | `Python` `MediaPipe` `OpenCV` |
+| 🎥 [**object-tracking-app**](https://github.com/marawanTamer/object-tracking-app) | Real-time moving object detection in videos using OpenCV MOG2 background subtraction, with a modern Streamlit interface. | `OpenCV` `Streamlit` `Jupyter` |
+| 📈 [**Time-Series-Forecasting-RNN-LSTM-GRU**](https://github.com/marawanTamer/Time-Series-Forecasting-RNN-LSTM-GRU) | A complete time series forecasting project that implements and compares RNN, LSTM, and GRU models to predict daily minimum temperatures from historical data. | `Python` `TensorFlow` `Keras` `Jupyter` |
+| 🔥 [**yolo-assignment**](https://github.com/marawanTamer/yolo-assignment) | Four practical computer vision tasks with Ultralytics YOLO: fire and smoke detection, object counting, VisionEye object mapping, and custom detection on the Neural Ocean dataset. | `Ultralytics` `YOLO` `Jupyter` |
+| 🍽️ [**ITI-Culinara-360**](https://github.com/marawanTamer/ITI-Culinara-360) | Culinara 360 web application built with Laravel as part of the ITI program. | `Laravel` `Blade` `PHP` |
 
-> 💡 Replace the rows above with your real projects and link each name to its repository.
+> 🔗 More projects, including NLP work, are available on my [GitHub profile](https://github.com/marawanTamer?tab=repositories).
 
 ---
 
