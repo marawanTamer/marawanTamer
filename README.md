@@ -7,11 +7,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Marwan+Tamer;AI+%26+Machine+Learning+Engineer;Deep+Learning+%7C+Computer+Vision+%7C+Generative+AI;Turning+data+into+intelligent+solutions" alt="Typing SVG" />
 </a>
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=marawanTamer&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/marawanTamer?style=for-the-badge&logo=github&color=181717)
-
 </div>
 
 ---
@@ -132,18 +127,32 @@ I aspire to contribute to innovative teams, continuously improve my technical ex
 
 ---
 
-## 📈 GitHub Stats
+## ⚙️ How I Build AI Projects
 
-<div align="center">
+```mermaid
+flowchart LR
+    A[📥 Data Collection<br/>Kaggle · Roboflow] --> B[🧹 Cleaning & EDA<br/>Pandas · NumPy · Seaborn]
+    B --> C[🧠 Modeling<br/>Scikit-learn · PyTorch · TensorFlow]
+    C --> D[📏 Evaluation<br/>Metrics · Visualization]
+    D --> E[🚀 Deployment<br/>Streamlit · Docker · Airflow]
+    style A fill:#0f2027,stroke:#36BCF7,color:#fff
+    style B fill:#0f2027,stroke:#36BCF7,color:#fff
+    style C fill:#0f2027,stroke:#36BCF7,color:#fff
+    style D fill:#0f2027,stroke:#36BCF7,color:#fff
+    style E fill:#0f2027,stroke:#36BCF7,color:#fff
+```
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marawanTamer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marawanTamer&layout=compact&theme=tokyonight&hide_border=true" />
+---
 
-<br/>
+## 📂 Featured Projects
 
-<img src="https://streak-stats.demolab.com?user=marawanTamer&theme=tokyonight&hide_border=true" height="170" />
+| Project | Description | Tech |
+|---------|-------------|------|
+| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `Python` `PyTorch` |
+| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `OpenCV` `YOLO` |
+| 🔹 **Project Name** | Short description of what it does and the problem it solves. | `LangChain` `Streamlit` |
 
-</div>
+> 💡 Replace the rows above with your real projects and link each name to its repository.
 
 ---
 
